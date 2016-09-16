@@ -90,6 +90,6 @@ Prototyping is a crucial part of the new designer's workflow. It allows for the 
 2. Sketch/wire-framing with paper & pencil
 3. Design a high-fidelity mockup with Sketch and or Photoshop 
 4. Bring mockup into InVision and create a user flow experience
-5. Internal review/feedback using InVision on design, user flow, etc. // **using InVision**
+5. Internal review/feedback on design, user flow, etc. // **using InVision**
 6. Make revisions based on feedback and data
 7. Present final mockup to client // **using InVision**
