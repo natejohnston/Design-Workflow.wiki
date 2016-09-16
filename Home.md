@@ -2,6 +2,13 @@
 
 This is a list/collection of various design/prototyping software and the pros/cons of each, as I test them out. The goal is to find an alternative solution to the Adobe software for creating viable web solutions and prototypes.
 
+### Current Workflow
+1. Initial client meeting, gathering concerns, ideas, etc.
+2. Sketch/wire-framing with paper & pencil
+3. Designing a higher-fidelity mockup with Photoshop
+4. Internal design meeting with web dev // **using static images**
+5. Present final design to client over join.me // **using static images**
+
 ***
 
 ## [Photoshop](http://www.adobe.com/products/photoshop.html)
@@ -49,6 +56,8 @@ Instead of editing each artboard's nav header, you can edit the symbol (like cha
 * Slight learning curve
 * Fairly new tool, not as well established as Adobe
 
+***
+
 # Prototyping Tools
 
 ## [InVision](https://www.invisionapp.com/#tour)
@@ -65,3 +74,23 @@ InVision is a web-based prototyping tool, which you can upload your mockups and 
 * Pricing gets slightly expensive when working in teams
 * Not the best tool suited for highly complex animations
 * Not quite sure how to manage it as a team
+
+***
+
+# Conclusion
+In conclusion, the current workflow has a major fault. Designers are presenting static images to the client for their approval & having to describe interactions using static images. Having a functional prototype that the client can click through provides a higher level experience that they can pull value from. 
+
+## Sketch vs. Photoshop
+Sketch is proving to be a valuable tool in creating digital media. It is a more refined tool, aimed specifically at the web/app crowd. It allows for a responsive and accurate representation of what the web will render - and it syncs with many prototyping tools on the market.
+
+## InVision is the Key
+Prototyping is a crucial part of the new designer's workflow. It allows for the designer to have a greater sense of discovery and to figure not only what works, but how it works and **why it works.** InVision is a grat tool and the value will come from how much effort teams put into establishing it into their workflow. We can now guide our designs based on real-time feedback, interactivity and data, rather than guessing at what may work or not. 
+
+### Proposed Workflow
+1. Initial client meeting, gathering concerns, ideas, etc.
+2. Sketch/wire-framing with paper & pencil
+3. Designing a higher-fidelity mockup with Sketch and or Photoshop 
+4. Bring mockup into InVision and create a user flow experience
+5. Internal review/feedback using InVision on design, user flow, etc. // **using interactive prototype**
+6. Make revisions based on feedback and data
+7. Present final mockup to client // **using interactive prototype**
