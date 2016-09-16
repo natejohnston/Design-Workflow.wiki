@@ -5,7 +5,7 @@ This is a list/collection of various design/prototyping software and the pros/co
 ### Current Workflow
 1. Initial client meeting, gathering concerns, ideas, etc.
 2. Sketch/wire-framing with paper & pencil
-3. Design a higher-fidelity mockup with Photoshop
+3. Design a high-fidelity mockup with Photoshop
 4. Internal design meeting with web dev // **using static images**
 5. Present final design to client over join.me // **using static images**
 
@@ -88,7 +88,7 @@ Prototyping is a crucial part of the new designer's workflow. It allows for the 
 ### Proposed Workflow
 1. Initial client meeting, gathering concerns, ideas, etc.
 2. Sketch/wire-framing with paper & pencil
-3. Design a higher-fidelity mockup with Sketch and or Photoshop 
+3. Design a high-fidelity mockup with Sketch and or Photoshop 
 4. Bring mockup into InVision and create a user flow experience
 5. Internal review/feedback using InVision on design, user flow, etc. // **using InVision**
 6. Make revisions based on feedback and data
