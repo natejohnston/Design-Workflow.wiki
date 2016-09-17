@@ -80,7 +80,7 @@ InVision is a web-based prototyping tool, which you can upload your mockups and 
 In conclusion, the current workflow has a major fault. Designers are presenting static images to the client for their approval & having to describe interactions using static images. Having a functional prototype that the client can click through provides a higher level experience that they can pull value from. 
 
 ## Sketch vs. Photoshop
-Sketch is proving to be a valuable tool in the designer's toolbox. It is a more refined than Photoshop, aimed specifically at the web/app crowd. It allows for a responsive and accurate representation of what the web will render - and it syncs with many prototyping tools on the market. It's lightweight, user-friendly and relatively cheap compared to Adobe Products. 
+Sketch is proving to be a valuable tool in the designer's toolbox. It is more refined than Photoshop, aimed specifically at the web/app crowd. Being vector-based, it allows for a responsive and accurate representation of what the web will render - and it syncs with many prototyping tools on the market. Symbols provides a very strong argument against photoshop, is it creates a flexible work It's lightweight, user-friendly and relatively cheap compared to Adobe Products. 
 
 ## InVision is the Key
 Prototyping is a crucial part of the new designer's workflow. It allows for the designer to have a greater sense of discovery and to figure not only what works, but how it works and **why it works.** InVision is a grat tool and the value will come from how much effort teams put into establishing it into their workflow. We can now guide our designs based on real-time feedback, interactivity and data, rather than guessing at what may work or not. 
