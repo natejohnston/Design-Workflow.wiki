@@ -93,3 +93,29 @@ Prototyping is a crucial part of the new designer's workflow. It allows for the 
 5. Internal review/feedback on design, user flow, etc. // **using InVision**
 6. Make revisions based on feedback and data
 7. Present final mockup to client // **using InVision**
+
+# Pricing
+
+### Sketch
+
+* 7 copies for ~~$693~~ $623 // **This is for 12mo of updates, but we can still use the program after that time expires**
+* 11 copies for ~~1089~~ $869 // **This is for 12mo of updates, but we can still use the program after that time expires**
+* As an individual user, your license entitles you to use a copy of Sketch on **two personal machines.**
+
+### InVision
+* Starter plan $15/mo or $180/year
+    * Allows for 3 active prototypes
+* Professional plan $25/mo or $300/year
+    * Allows for unlimited active prototypes
+* Allows up to 4 designers (not including account admin), which can collaborate on prototypes, create their own, etc.
+
+### Zeplin
+* FREE for 1 active project
+* Starter plan $15/mo
+    * Allows for 3 active projects
+* Unlimited team members
+* Allows for archiving old projects
+* Deliverable for web
+
+
+
